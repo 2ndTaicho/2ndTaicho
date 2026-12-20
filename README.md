@@ -1,75 +1,106 @@
-
 <div align="center">
+  <img src="assets/opening.gif" width="100%" alt="2ndTaicho — coding after midnight. Animated manga scene of a developer in a rainy city." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9B6F1,50:F5B9D7,100:B6D9FA&height=200&section=header&text=2ndTaicho&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
-
-### ♡ developer · designer · digital dreamer ♡
-
-*Creating little corners of the internet.*
-
-<img src="https://img.shields.io/badge/Status-Creating-C9B6F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/Powered%20by-Curiosity-F5B9D7?style=flat-square"/>
-
+  <p>
+    <a href="https://github.com/2ndTaicho?tab=repositories">Repositories</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/2ndTaicho?tab=stars">Watchlist</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/2ndTaicho">GitHub</a>
+  </p>
 </div>
 
----
-
-### ୨୧ A little about me
-
-I'm a software development student who enjoys
-combining creativity with technology.
-
-- Building aesthetic and functional websites.
-- Exploring full-stack development and databases.
-- Interested in UI/UX and creative design.
-- Lover of anime, art, fashion and storytelling.
-
----
+## ◈ About me
 
 <div align="center">
-
-### ✧ My little toolbox
-
-![HTML](https://img.shields.io/badge/HTML5-F5B9D7?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-C9B6F1?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-B6D9FA?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-C9B6F1?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-F5B9D7?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-B6D9FA?style=for-the-badge&logo=mysql&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-C9B6F1?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F5B9D7?style=for-the-badge&logo=git&logoColor=white)
-
+  <img src="assets/about.svg" width="63%" alt="const taicho: software development student; interests in web development, UI/UX, anime, art and fashion; learning full-stack development, SQL and databases; currently building creative projects." />
+  <img src="assets/rainy-study.gif" width="35%" alt="Animated manga panel of a rainy night study." />
 </div>
 
----
+I enjoy creating digital experiences that feel personal, combining design with code and learning something new along the way.
 
-### ୨୧ The project collection
+## ◈ Tech stack
 
-| Project | Description |
-| :--- | :--- |
-| [pasteluno](https://github.com/2ndTaicho/pasteluno) | Creative web project |
-| [deardiary](https://github.com/2ndTaicho/deardiary) | Personal digital space |
-| [kittycalculator](https://github.com/2ndTaicho/kittycalculator) | Playful little utility |
-| [PocketPet](https://github.com/2ndTaicho/PocketPet) | Virtual companion |
-| [sumaiyahscorner](https://github.com/2ndTaicho/sumaiyahscorner) | Personal website project |
+**Frontend**
 
----
+<img src="assets/skills/html.svg" height="32" alt="HTML" />
+<img src="assets/skills/css.svg" height="32" alt="CSS" />
+<img src="assets/skills/javascript.svg" height="32" alt="JavaScript" />
+<img src="assets/skills/typescript.svg" height="32" alt="TypeScript" />
+<img src="assets/skills/nextjs.svg" height="32" alt="Next.js" />
+
+**Backend & databases**
+
+<img src="assets/skills/php.svg" height="32" alt="PHP" />
+<img src="assets/skills/sql.svg" height="32" alt="SQL" />
+<img src="assets/skills/mysql.svg" height="32" alt="MySQL" />
+
+**Developer tools**
+
+<img src="assets/skills/git.svg" height="32" alt="Git" />
+<img src="assets/skills/github.svg" height="32" alt="GitHub" />
+<img src="assets/skills/vscode.svg" height="32" alt="VS Code" />
+
+## ◈ Featured work
 
 <div align="center">
+  <a href="https://github.com/2ndTaicho/deardiary"><img src="assets/projects/deardiary.svg" width="48%" alt="Dear Diary — JavaScript journaling project." /></a>
+  <a href="https://github.com/2ndTaicho/pasteluno"><img src="assets/projects/pasteluno.svg" width="48%" alt="Pastel Uno — JavaScript card game." /></a>
 
-### ✧ My GitHub activity
+  <a href="https://github.com/2ndTaicho/PocketPet"><img src="assets/projects/pocketpet.svg" width="48%" alt="Pocket Pet — JavaScript virtual companion." /></a>
+  <a href="https://github.com/2ndTaicho/kittycalculator"><img src="assets/projects/kittycalculator.svg" width="48%" alt="Kitty Calculator — JavaScript calculator." /></a>
 
-<img src="https://github-readme-stats.vercel.app/api?username=2ndTaicho&show_icons=true&hide_border=true&bg_color=00000000&title_color=C9B6F1&text_color=9DA3A4&icon_color=F5B9D7" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2ndTaicho&layout=compact&hide_border=true&bg_color=00000000&title_color=C9B6F1&text_color=9DA3A4" width="40%"/>
-
----
-
-*Made with love, curiosity & a little bit of chaos.*
-
-♡ Thanks for stopping by ♡
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9B6F1,50:F5B9D7,100:B6D9FA&height=100&section=footer" width="100%"/>
-
+  <a href="https://github.com/2ndTaicho/sumaiyahscorner"><img src="assets/projects/sumaiyahscorner.svg" width="48%" alt="Sumaiyah's Corner — CSS personal website." /></a>
+  <img src="assets/projects/aftercredits.svg" width="48%" alt="After Credits — planned full-stack SQL media review archive." />
 </div>
-  
+
+## ◈ GitHub trophies
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=2ndTaicho&amp;theme=dracula&amp;no-bg=true&amp;no-frame=true&amp;column=3&amp;margin-w=12&amp;margin-h=12" width="100%" alt="Dynamically generated GitHub profile trophies for 2ndTaicho, based on public GitHub activity." />
+  </a>
+</div>
+
+<sub>Trophies are generated by GitHub Profile Trophy from public account activity. Official earned achievements appear on my <a href="https://github.com/2ndTaicho">GitHub profile</a> when awarded and visible.</sub>
+
+## ◈ GitHub analytics
+
+<details open>
+<summary><img src="assets/analytics/overview.svg" height="34" alt="Account overview" /></summary>
+
+<p align="center">
+  <a href="https://github.com/2ndTaicho">
+    <img src="https://github-stats-extended.vercel.app/api?username=2ndTaicho&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=181321&amp;title_color=C9B6F1&amp;text_color=EEE6F3&amp;icon_color=F5B9D7&amp;border_color=6C5574&amp;custom_title=Account%20overview" alt="GitHub account overview for 2ndTaicho — actual public account data" width="96%" />
+  </a>
+</p>
+
+</details>
+
+<details>
+<summary><img src="assets/analytics/languages.svg" height="34" alt="Language breakdown" /></summary>
+
+<p align="center">
+  <a href="https://github.com/2ndTaicho?tab=repositories">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=2ndTaicho&amp;layout=donut&amp;bg_color=181321&amp;title_color=F5B9D7&amp;text_color=EEE6F3&amp;border_color=6C5574&amp;custom_title=Repository%20languages" alt="Actual language breakdown of public repositories" width="96%" />
+  </a>
+</p>
+
+</details>
+
+<details>
+<summary><img src="assets/analytics/contributions.svg" height="34" alt="Contribution activity" /></summary>
+
+<p align="center">
+  <a href="https://github.com/2ndTaicho">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=2ndTaicho&amp;bg_color=181321&amp;color=C9B6F1&amp;line=F5B9D7&amp;point=B6D9FA&amp;area=true&amp;area_color=514364&amp;hide_border=true&amp;custom_title=Contribution%20activity&amp;radius=12" alt="Actual recent GitHub contribution activity" width="100%" />
+  </a>
+</p>
+
+</details>
+
+<sub>Analytics use public GitHub data via GitHub Stats Extended and GitHub Readme Activity Graph.</sub>
+
+<div align="center">
+  <img src="assets/ending.svg" width="100%" alt="To be continued." />
+</div>
