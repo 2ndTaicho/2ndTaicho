@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="246" viewBox="0 0 760 246" role="img" aria-labelledby="title desc">
+  <title id="title">Technology stack</title>
+  <desc id="desc">Frontend: HTML5, CSS3, JavaScript, TypeScript, Next.js, Bootstrap, jQuery. Backend and databases: C#, SQL, Python, PHP, MySQL. Tools and design: Git, GitHub, VS Code, Photoshop.</desc>
+
+  <defs>
+    <linearGradient id="pink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#FCE3EF"/>
+      <stop offset=".5" stop-color="#F5B9D7"/>
+      <stop offset="1" stop-color="#DFA6C8"/>
+    </linearGradient>
+
+    <linearGradient id="lavender" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#E8DDFB"/>
+      <stop offset=".5" stop-color="#C9B6F1"/>
+      <stop offset="1" stop-color="#AA96D7"/>
+    </linearGradient>
+
+    <linearGradient id="blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#E0F1FF"/>
+      <stop offset=".5" stop-color="#B6D9FA"/>
+      <stop offset="1" stop-color="#91B7E2"/>
+    </linearGradient>
+
+    <filter id="raise" x="-25%" y="-60%" width="150%" height="230%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2" result="blur"/>
+      <feOffset in="blur" dx="-2" dy="-2" result="upper"/>
+      <feFlood flood-color="#F9E9FF" flood-opacity=".2" result="light"/>
+      <feComposite in="light" in2="upper" operator="in" result="highlight"/>
+      <feOffset in="blur" dx="2" dy="4" result="lower"/>
+      <feFlood flood-color="#08060E" flood-opacity=".65" result="dark"/>
+      <feComposite in="dark" in2="lower" operator="in" result="shadow"/>
+
+      <feMerge>
+        <feMergeNode in="highlight"/>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .pill {
+        stroke: #FFFFFF;
+        stroke-opacity: .5;
+        stroke-width: .8;
+        filter: url(#raise);
+      }
+
+      .pink { fill: url(#pink); }
+      .lavender { fill: url(#lavender); }
+      .blue { fill: url(#blue); }
+
+      .label {
+        font-family: Arial, sans-serif;
+        font-weight: 600;
+        font-size: 15px;
+        fill: #B3A0CA;
+      }
+
+      .name {
+        font-family: Arial, sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        fill: #322942;
+        text-anchor: middle;
+      }
+
+      @media(prefers-color-scheme:light) {
+        .label { fill: #665478; }
+      }
+    </style>
+  </defs>
+
+  <!-- Frontend -->
+
+  <text class="label" x="9" y="17">Frontend</text>
+
+  <g transform="translate(9 28)">
+    <rect height="34" rx="17" class="pill pink" width="86"/>
+    <text class="name" x="43" y="22">HTML5</text>
+  </g>
+
+  <g transform="translate(104 28)">
+    <rect height="34" rx="17" class="pill lavender" width="82"/>
+    <text class="name" x="41" y="22">CSS3</text>
+  </g>
+
+  <g transform="translate(195 28)">
+    <rect height="34" rx="17" class="pill blue" width="118"/>
+    <text class="name" x="59" y="22">JavaScript</text>
+  </g>
+
+  <g transform="translate(322 28)">
+    <rect height="34" rx="17" class="pill lavender" width="118"/>
+    <text class="name" x="59" y="22">TypeScript</text>
+  </g>
+
+  <g transform="translate(449 28)">
+    <rect height="34" rx="17" class="pill pink" width="88"/>
+    <text class="name" x="44" y="22">Next.js</text>
+  </g>
+
+  <g transform="translate(546 28)">
+    <rect height="34" rx="17" class="pill blue" width="104"/>
+    <text class="name" x="52" y="22">Bootstrap</text>
+  </g>
+
+  <g transform="translate(659 28)">
+    <rect height="34" rx="17" class="pill lavender" width="91"/>
+    <text class="name" x="45.5" y="22">jQuery</text>
+  </g>
+
+  <!-- Backend and databases -->
+
+  <text class="label" x="9" y="99">Backend &amp; databases</text>
+
+  <g transform="translate(9 110)">
+    <rect height="34" rx="17" class="pill lavender" width="76"/>
+    <text class="name" x="38" y="22">C#</text>
+  </g>
+
+  <g transform="translate(94 110)">
+    <rect height="34" rx="17" class="pill blue" width="76"/>
+    <text class="name" x="38" y="22">SQL</text>
+  </g>
+
+  <g transform="translate(179 110)">
+    <rect height="34" rx="17" class="pill pink" width="94"/>
+    <text class="name" x="47" y="22">Python</text>
+  </g>
+
+  <g transform="translate(282 110)">
+    <rect height="34" rx="17" class="pill lavender" width="76"/>
+    <text class="name" x="38" y="22">PHP</text>
+  </g>
+
+  <g transform="translate(367 110)">
+    <rect height="34" rx="17" class="pill blue" width="94"/>
+    <text class="name" x="47" y="22">MySQL</text>
+  </g>
+
+  <!-- Developer tools and design -->
+
+  <text class="label" x="9" y="181">Tools &amp; design</text>
+
+  <g transform="translate(9 192)">
+    <rect height="34" rx="17" class="pill pink" width="72"/>
+    <text class="name" x="36" y="22">Git</text>
+  </g>
+
+  <g transform="translate(90 192)">
+    <rect height="34" rx="17" class="pill lavender" width="91"/>
+    <text class="name" x="45.5" y="22">GitHub</text>
+  </g>
+
+  <g transform="translate(190 192)">
+    <rect height="34" rx="17" class="pill blue" width="98"/>
+    <text class="name" x="49" y="22">VS Code</text>
+  </g>
+
+  <g transform="translate(297 192)">
+    <rect height="34" rx="17" class="pill pink" width="124"/>
+    <text class="name" x="62" y="22">Photoshop</text>
+  </g>
+</svg>
