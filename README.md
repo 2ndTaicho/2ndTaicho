@@ -2,11 +2,29 @@
   <img src="assets/opening.gif" width="100%" alt="2ndTaicho — coding after midnight. Animated manga scene of a developer in a rainy city." />
 
   <p>
+    <samp>── creative developer / ク リ エ イ タ ー</samp>
+    <br />
+    <sub>Designing beyond the screen.</sub>
+    <br />
+    <sub>Web development, databases & digital design.</sub>
+  </p>
+
+  <p>
     <a href="https://github.com/2ndTaicho?tab=repositories">Repositories</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/2ndTaicho?tab=stars">Watchlist</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/2ndTaicho">GitHub</a>
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/sumaiyahdomingo">
+      <img src="https://img.shields.io/badge/LinkedIn-C9B6F1?style=flat-square&logo=linkedin&logoColor=302344" height="25" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="https://2ndtaicho.github.io/sumaiyahscorner/">
+      <img src="https://img.shields.io/badge/Portfolio-F5B9D7?style=flat-square&logo=googlechrome&logoColor=432638" height="25" alt="Live Portfolio" />
+    </a>
   </p>
 </div>
 
