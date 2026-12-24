@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="assets/opening.gif" width="100%" alt="2ndTaicho — coding after midnight. Animated manga scene of a developer in a rainy city." />
 
@@ -6,7 +7,7 @@
     <br />
     <sub>Designing beyond the screen.</sub>
     <br />
-    <sub>Web development, databases & digital design.</sub>
+    <sub>Web development, databases &amp; digital design.</sub>
   </p>
 
   <p>
@@ -18,13 +19,9 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/sumaiyahdomingo">
-      <img src="https://img.shields.io/badge/LinkedIn-C9B6F1?style=flat-square&logo=linkedin&logoColor=302344" height="25" alt="LinkedIn" />
-    </a>
+    <a href="https://www.linkedin.com/in/sumaiyahdomingo"><img src="https://img.shields.io/badge/LinkedIn-C9B6F1?style=flat-square&amp;logo=linkedin&amp;logoColor=302344" height="25" alt="LinkedIn" /></a>
     &nbsp;
-    <a href="https://2ndtaicho.github.io/sumaiyahscorner/">
-      <img src="https://img.shields.io/badge/Portfolio-F5B9D7?style=flat-square&logo=googlechrome&logoColor=432638" height="25" alt="Live Portfolio" />
-    </a>
+    <a href="https://2ndtaicho.github.io/sumaiyahscorner/"><img src="https://img.shields.io/badge/Portfolio-F5B9D7?style=flat-square&amp;logo=googlechrome&amp;logoColor=432638" height="25" alt="Live portfolio" /></a>
   </p>
 </div>
 
@@ -39,25 +36,7 @@ I enjoy creating digital experiences that feel personal, combining design with c
 
 ## ◈ Tech stack
 
-**Frontend**
-
-<img src="assets/skills/html.svg" height="32" alt="HTML" />
-<img src="assets/skills/css.svg" height="32" alt="CSS" />
-<img src="assets/skills/javascript.svg" height="32" alt="JavaScript" />
-<img src="assets/skills/typescript.svg" height="32" alt="TypeScript" />
-<img src="assets/skills/nextjs.svg" height="32" alt="Next.js" />
-
-**Backend & databases**
-
-<img src="assets/skills/php.svg" height="32" alt="PHP" />
-<img src="assets/skills/sql.svg" height="32" alt="SQL" />
-<img src="assets/skills/mysql.svg" height="32" alt="MySQL" />
-
-**Developer tools**
-
-<img src="assets/skills/git.svg" height="32" alt="Git" />
-<img src="assets/skills/github.svg" height="32" alt="GitHub" />
-<img src="assets/skills/vscode.svg" height="32" alt="VS Code" />
+<img src="assets/tech-stack.svg" width="760" alt="Frontend: HTML5, CSS3, JavaScript, TypeScript, Next.js, Bootstrap, jQuery. Backend and databases: C#, SQL, Python, PHP, MySQL. Tools and design: Git, GitHub, VS Code, Photoshop." />
 
 ## ◈ Featured work
 
@@ -84,40 +63,36 @@ I enjoy creating digital experiences that feel personal, combining design with c
 
 ## ◈ GitHub analytics
 
-<details open>
-<summary><img src="assets/analytics/overview.svg" height="34" alt="Account overview" /></summary>
+<sub>活動記録 / Activity archive</sub>
 
-<p align="center">
-  <a href="https://github.com/2ndTaicho">
-    <img src="https://github-stats-extended.vercel.app/api?username=2ndTaicho&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=181321&amp;title_color=C9B6F1&amp;text_color=EEE6F3&amp;icon_color=F5B9D7&amp;border_color=6C5574&amp;custom_title=Account%20overview" alt="GitHub account overview for 2ndTaicho — actual public account data" width="96%" />
-  </a>
-</p>
+<details>
+<summary><b>Account overview</b> &nbsp; ── &nbsp; <sub>アカウント</sub></summary>
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=2ndTaicho&amp;show_icons=true&amp;hide_rank=true&amp;hide_title=true&amp;hide_border=true&amp;bg_color=191520&amp;text_color=E6DDED&amp;icon_color=F5B9D7&amp;title_color=C9B6F1&amp;border_radius=12" width="380" alt="GitHub account statistics" />
+</div>
 
 </details>
 
 <details>
-<summary><img src="assets/analytics/languages.svg" height="34" alt="Language breakdown" /></summary>
+<summary><b>Language breakdown</b> &nbsp; ── &nbsp; <sub>使用言語</sub></summary>
 
-<p align="center">
-  <a href="https://github.com/2ndTaicho?tab=repositories">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=2ndTaicho&amp;layout=donut&amp;bg_color=181321&amp;title_color=F5B9D7&amp;text_color=EEE6F3&amp;border_color=6C5574&amp;custom_title=Repository%20languages" alt="Actual language breakdown of public repositories" width="96%" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=2ndTaicho&amp;layout=donut&amp;hide_title=true&amp;hide_border=true&amp;bg_color=191520&amp;title_color=F5B9D7&amp;text_color=E6DDED&amp;border_radius=12&amp;langs_count=6" width="380" alt="Repository language breakdown" />
+</div>
 
 </details>
 
 <details>
-<summary><img src="assets/analytics/contributions.svg" height="34" alt="Contribution activity" /></summary>
+<summary><b>Contribution activity</b> &nbsp; ── &nbsp; <sub>活動履歴</sub></summary>
 
-<p align="center">
-  <a href="https://github.com/2ndTaicho">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=2ndTaicho&amp;bg_color=181321&amp;color=C9B6F1&amp;line=F5B9D7&amp;point=B6D9FA&amp;area=true&amp;area_color=514364&amp;hide_border=true&amp;custom_title=Contribution%20activity&amp;radius=12" alt="Actual recent GitHub contribution activity" width="100%" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=2ndTaicho&amp;bg_color=191520&amp;color=C9B6F1&amp;line=F5B9D7&amp;point=B6D9FA&amp;area=true&amp;area_color=514364&amp;hide_border=true&amp;custom_title=Contribution%20history&amp;radius=12" width="640" alt="GitHub contribution activity" />
+</div>
 
 </details>
 
-<sub>Analytics use public GitHub data via GitHub Stats Extended and GitHub Readme Activity Graph.</sub>
+<sub>Statistics generated from public GitHub activity via GitHub Stats Extended and GitHub Readme Activity Graph.</sub>
 
 <div align="center">
   <img src="assets/ending.svg" width="100%" alt="To be continued." />
